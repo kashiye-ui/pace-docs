@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>プライバシーポリシー — Pace</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    max-width: 42rem; margin: 0 auto; padding: 2.5rem 1.25rem 6rem;
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", sans-serif;
+    line-height: 1.9; color: #1c1c1e; background: #fff;
+    font-feature-settings: "palt";
+  }
+  @media (prefers-color-scheme: dark) { body { color: #e8e8ed; background: #14161c; } }
+  h1 { font-size: 1.6rem; font-weight: 600; margin-bottom: .25rem; }
+  h2 { font-size: 1.15rem; font-weight: 600; margin-top: 2.5rem; }
+  .lead { color: #6b6b70; margin-top: 0; }
+  @media (prefers-color-scheme: dark) { .lead { color: #9a9aa2; } }
+  table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: .95rem; }
+  th, td { border-bottom: 1px solid rgba(128,128,128,.3); padding: .55rem .4rem; text-align: left; vertical-align: top; }
+  code { font-size: .9em; background: rgba(128,128,128,.15); padding: .1em .35em; border-radius: 3px; }
+  footer { margin-top: 4rem; font-size: .85rem; color: #6b6b70; }
+</style>
+</head>
+<body>
+
+<h1>プライバシーポリシー</h1>
+<p class="lead">Pace（自然のリズム）／ 最終更新: 2026年8月24日</p>
+
+<p>
+Pace は、月の満ち欠け・潮の満ち引き・日の出と日の入りから 1 日の設計図を組み立てる
+Apple Watch アプリです。このページでは、Pace が扱う情報について説明します。
+</p>
+
+<h2>要点</h2>
+<ul>
+  <li>Pace は<strong>ネットワーク通信を行いません</strong>。計算はすべて端末の中で完結します。</li>
+  <li>アカウント登録もログインもありません。</li>
+  <li>開発者が利用者の情報を受け取ることはありません。</li>
+  <li>広告も、アクセス解析も、トラッキングもありません。</li>
+</ul>
+
+<h2>端末内に保存する情報</h2>
+
+<p>次の情報を、端末内（App Group の UserDefaults）にのみ保存します。</p>
+
+<table>
+  <tr><th>情報</th><th>用途</th><th>削除方法</th></tr>
+  <tr>
+    <td>選択した観測地点</td>
+    <td>潮汐と日の出・日の入りの計算</td>
+    <td rowspan="3">設定画面の「端末内のデータを消す」で、すべて削除できます。アプリを削除した場合も消えます。</td>
+  </tr>
+  <tr>
+    <td>生年月日（任意・省略可）</td>
+    <td>呼吸誘導の初期パターンの選択</td>
+  </tr>
+  <tr>
+    <td>通知のオン／オフと時刻</td>
+    <td>通知の予約</td>
+  </tr>
+</table>
+
+<p>
+生年月日の入力は任意です。入力しなくてもすべての機能を使えます。
+</p>
+
+<h2>iPhone と Apple Watch のあいだの同期</h2>
+
+<p>
+上記の設定は、ペアリング済みの iPhone と Apple Watch のあいだで直接やりとりされます
+（Apple の WatchConnectivity を使用）。この通信は 2 台の端末間で完結し、
+開発者のサーバーや第三者を経由しません。
+</p>
+
+<h2>ヘルスケア（HealthKit）</h2>
+
+<p>
+ヘルスケアの参照は<strong>初期状態でオフ</strong>です。設定でオンにし、
+ヘルスケアの許可を与えた場合にのみ、次の情報を<strong>読み取り</strong>ます。
+</p>
+
+<ul>
+  <li>心拍数</li>
+  <li>心拍変動（SDNN）</li>
+  <li>安静時心拍数</li>
+  <li>歩数</li>
+  <li>アクティブエネルギー</li>
+</ul>
+
+<p>
+読み取った値は端末の外に送信しません。ヘルスケアへの書き込みも行いません。
+用途は、その日の流れと今の様子のあいだに開きがありそうなときに、
+画面に一行を添えることだけです。
+</p>
+
+<p>
+Pace は医療機器ではありません。読み取った値を診断・治療・予防の目的には使用せず、
+健康状態についての判断や助言も行いません。
+</p>
+
+<h2>位置情報</h2>
+
+<p>
+オンボーディングで「現在地にいちばん近い港」を選ぶときにのみ、一度だけ位置情報を使用します。
+選んだ後は破棄し、保存も送信もしません。この機能を使わずに、一覧から手動で選ぶこともできます。
+</p>
+
+<h2>通知</h2>
+
+<p>
+朝のペース、潮の変わり目、光の時間、月の節目の通知は、すべて端末内で予約される
+ローカル通知です。プッシュ通知サーバーは使用していません。
+</p>
+
+<h2>潮汐データについて</h2>
+
+<p>
+潮汐の計算には、気象庁が公表している調和定数（全国 70 地点）をアプリに内蔵しています。
+利用時に外部へ問い合わせることはありません。
+</p>
+<p>
+出典: 気象庁 潮汐・海面水位のデータ
+（<code>https://www.data.jma.go.jp/kaiyou/db/tide/suisan/</code>）
+</p>
+
+<h2>Apple から開発者に渡る情報</h2>
+
+<p>
+Pace 自身は情報を送信しませんが、App Store および TestFlight の仕組みを通じて、
+Apple から開発者に次の情報が渡ることがあります。これは Apple の提供する機能であり、
+Pace が独自に収集しているものではありません。
+</p>
+
+<ul>
+  <li>ダウンロード数や地域などの統計（個人を識別しない集計値）</li>
+  <li>利用者が「iPhone の解析を共有」を有効にしている場合のクラッシュ情報</li>
+  <li>TestFlight で送られたフィードバックとスクリーンショット</li>
+</ul>
+
+<p>
+これらの取り扱いは Apple のプライバシーポリシーに従います。
+</p>
+
+<h2>お子様の利用について</h2>
+
+<p>
+Pace は年齢を問わず利用できますが、個人を識別する情報を収集しないため、
+年齢に応じた区別を行っていません。
+</p>
+
+<h2>このポリシーの変更</h2>
+
+<p>
+内容を変更する場合は、このページを更新し、上部の最終更新日を改めます。
+扱う情報の範囲が広がる変更を行う場合は、アプリの更新情報でもお知らせします。
+</p>
+
+<h2>お問い合わせ</h2>
+
+<p>
+このポリシーについてのご質問は <code>kashiye@gmail.com</code> までご連絡ください。
+</p>
+
+<footer>
+かしのきラボ ／ Pace
+</footer>
+
+</body>
+</html>
